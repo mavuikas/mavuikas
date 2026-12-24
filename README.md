@@ -1,6 +1,4 @@
-<p align="center">
-<a href="https://colormytree.me/2026/01JEACFNGH9E8N3BCCJKD9CFJ9" target="_blank">Consider coloring my tree! 🎄</a>
-</p>
+
 
 <div align="center">
    
